@@ -1,0 +1,117 @@
+/* Background gradasi ungu ke pink */
+body,
+html {
+  height: 100%;
+  margin: 0;
+  background: linear-gradient(135deg, #6a11cb, #ff477e);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card login transparan */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+  z-index: 1; /* di depan animasi */
+  /* style lain */
+}
+
+/* Logo di atas tengah card */
+.login-logo {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Style tombol */
+.btn-login {
+  background-color: #ffffff33;
+  border: none;
+}
+.btn-login:hover {
+  background-color: #680c0c83;
+}
+
+/* Responsive padding untuk card di perangkat kecil */
+@media (max-width: 576px) {
+  .login-card {
+    padding: 1.5rem 1rem;
+    margin: 0 1rem;
+  }
+}
+
+/* Style glassmorphism untuk input form */
+.form-control {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: #ff477e;
+  box-shadow: 0 0 8px rgba(255, 71, 126, 0.6);
+  color: white;
+}
+
+.input-icon-wrapper {
+  position: relative;
+}
+.input-icon-wrapper input {
+  padding-right: 2.5rem; /* ruang untuk ikon */
+}
+.input-icon-wrapper .toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 1.25rem;
+  cursor: pointer;
+  user-select: none;
+}
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+.password-wrapper input {
+  padding-right: 2.5rem;
+}
+.password-wrapper .toggle-password {
+  position: absolute;
+  top: 72%;
+  right: 0.75rem;
+  transform: translateY(-50%);
+  color: #ffffff;
+  font-size: 1.25rem;
+  cursor: pointer;
+  user-select: none;
+  z-index: 2;
+}
+
+#particles-js {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  background-color: #00000000; /* latar hitam agar bintang terlihat */
+  pointer-events: none;
+}
